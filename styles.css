@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #fff8f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #d63447;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1599785209798-f89efb03d6a1?fit=crop&w=1400&q=80') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero .btn {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #fff;
+  color: #d63447;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.menu {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 2.2em;
+  margin-bottom: 40px;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.item {
+  background: #fff5f5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.testimonios {
+  background: #ffe6e6;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.testimonios h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.testimonios blockquote {
+  font-style: italic;
+  margin: 15px auto;
+  max-width: 600px;
+}
+
+footer {
+  background: #d63447;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer .redes a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
